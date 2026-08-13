@@ -56,5 +56,3 @@ employ1.GetInfor(employ1.Name , employ1.LastName , employ1.Age , employ1.Positio
 employ1.NewSalary = Convert.ToDecimal(Console.ReadLine());
 employ1.AboutSalary(employ1.NewSalary);
 employ1.NewInfo(employ1.Name , employ1.LastName , employ1.Age , employ1.Position , employ1.NewSalary); */
-
-//task 5
