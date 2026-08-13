@@ -1,0 +1,14 @@
+C:\Users\mardin it\OneDrive\Desktop\С# projects\7lesson\bin\Debug\net10.0\7lesson.exe
+C:\Users\mardin it\OneDrive\Desktop\С# projects\7lesson\bin\Debug\net10.0\7lesson.deps.json
+C:\Users\mardin it\OneDrive\Desktop\С# projects\7lesson\bin\Debug\net10.0\7lesson.runtimeconfig.json
+C:\Users\mardin it\OneDrive\Desktop\С# projects\7lesson\bin\Debug\net10.0\7lesson.dll
+C:\Users\mardin it\OneDrive\Desktop\С# projects\7lesson\bin\Debug\net10.0\7lesson.pdb
+C:\Users\mardin it\OneDrive\Desktop\С# projects\7lesson\obj\Debug\net10.0\7lesson.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mardin it\OneDrive\Desktop\С# projects\7lesson\obj\Debug\net10.0\7lesson.AssemblyInfoInputs.cache
+C:\Users\mardin it\OneDrive\Desktop\С# projects\7lesson\obj\Debug\net10.0\7lesson.AssemblyInfo.cs
+C:\Users\mardin it\OneDrive\Desktop\С# projects\7lesson\obj\Debug\net10.0\7lesson.csproj.CoreCompileInputs.cache
+C:\Users\mardin it\OneDrive\Desktop\С# projects\7lesson\obj\Debug\net10.0\7lesson.dll
+C:\Users\mardin it\OneDrive\Desktop\С# projects\7lesson\obj\Debug\net10.0\refint\7lesson.dll
+C:\Users\mardin it\OneDrive\Desktop\С# projects\7lesson\obj\Debug\net10.0\7lesson.pdb
+C:\Users\mardin it\OneDrive\Desktop\С# projects\7lesson\obj\Debug\net10.0\7lesson.genruntimeconfig.cache
+C:\Users\mardin it\OneDrive\Desktop\С# projects\7lesson\obj\Debug\net10.0\ref\7lesson.dll
